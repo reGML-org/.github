@@ -1,3 +1,3 @@
-# Hello!
+# reGML
 
-This is the organization for the GameMaker runner reGML, targeting Nintendo DSi, Wii U, desktop, and web.
+C++ reimplementation of the GameMaker runner and bytecode VM, built for Nintendo DSi, Wii U, Wii, desktop, and web.
